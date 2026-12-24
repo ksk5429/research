@@ -21,9 +21,9 @@ velocimetry, finite element limit analysis, and digital twins.
 This repository hosts the source for [ksk5429.github.io/research](https://ksk5429.github.io/research/), built with the
 [al-folio](https://github.com/alshedivat/al-folio) Jekyll theme (MIT).
 
-* Content lives in `_pages/`, `_bibliography/papers.bib` and `_data/cv.yml`.
-* Theme and layout files (`_layouts/`, `_sass/`, `_includes/`, `assets/`) are al-folio upstream, modified minimally.
-* GitHub Actions workflow at `.github/workflows/deploy.yml` builds and deploys to GitHub Pages on every push to `main`.
+- Content lives in `_pages/`, `_bibliography/papers.bib` and `_data/cv.yml`.
+- Theme and layout files (`_layouts/`, `_sass/`, `_includes/`, `assets/`) are al-folio upstream, modified minimally.
+- GitHub Actions workflow at `.github/workflows/deploy.yml` builds and deploys to GitHub Pages on every push to `main`.
 
 ### Local preview
 
@@ -38,8 +38,8 @@ Requires Ruby ≥ 3.0 and Bundler. Then open `http://localhost:4000/research/`.
 
 ## Contact
 
-* GitHub: [@ksk5429](https://github.com/ksk5429)
-* ResearchGate: [Kyeong-Sun-Kim-2](https://www.researchgate.net/profile/Kyeong-Sun-Kim-2)
+- GitHub: [@ksk5429](https://github.com/ksk5429)
+- ResearchGate: [Kyeong-Sun-Kim-2](https://www.researchgate.net/profile/Kyeong-Sun-Kim-2)
 
 ---
 
