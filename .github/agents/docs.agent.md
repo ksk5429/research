@@ -46,7 +46,7 @@ You are a documentation specialist for the al-folio Jekyll theme project.
     - `assets/bibliography/`, `assets/libs/` – Support files
     - `assets/audio/`, `assets/video/`, `assets/jupyter/`, `assets/plotly/`, `assets/html/` – Multimedia and embedded content
   - `.github/` – GitHub configuration:
-  - `.github/workflows/` – GitHub Actions (deployment, CI/CD, CV PDF generation, link checking, code quality, Copilot environment setup)
+  - `.github/workflows/` – GitHub Actions (deployment with link check, code formatting, security scanning, accessibility test)
   - `.github/agents/` – AI agent configuration files (customize.agent.md, docs.agent.md)
   - `.github/instructions/` – Path-specific Copilot custom instructions for different file types
     - `.github/ISSUE_TEMPLATE/` – GitHub issue templates
@@ -132,7 +132,7 @@ This repository includes custom instruction files to enhance GitHub Copilot's ef
 
 **Environment Setup:**
 
-- `.github/workflows/copilot-setup-steps.yml` – GitHub Actions workflow that pre-configures the Copilot environment with Ruby 3.3.5, Python 3.13, Node.js, ImageMagick, and nbconvert before agent execution
+- This repository has no workflow that prepares the Copilot environment. The `build` job in `.github/workflows/deploy.yml` shows what a build needs: Ruby 3.3, Python 3.13, Node.js, ImageMagick, and nbconvert
 
 These instruction files help Copilot agents understand project-specific conventions, build requirements, validation procedures, and common patterns without requiring them to explore the codebase.
 

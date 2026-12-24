@@ -13,9 +13,9 @@
 **Core Technologies:**
 
 - **Jekyll:** v4.x (Ruby static site generator)
-- **Ruby:** 3.3.5 (primary CI/CD version), 3.2.2 (some workflows)
+- **Ruby:** 3.3 (CI/CD version, always the newest release of the series)
 - **Python:** 3.13 (for nbconvert, jupyter notebook support)
-- **Node.js:** Latest (for purgecss and prettier)
+- **Node.js:** 24 for prettier; the runner's own version for purgecss
 - **Docker:** Uses prebuilt image `amirpourmand/al-folio:v0.16.3` (Ruby slim-based)
 
 **Build Dependencies (from Gemfile):**
@@ -33,7 +33,7 @@
 
 **Code Quality Tools:**
 
-- **Prettier:** v3.8.0+ with `@shopify/prettier-plugin-liquid` – Code formatter (mandatory for PRs)
+- **Prettier:** with `@shopify/prettier-plugin-liquid`, both in the versions of `package-lock.json` – Code formatter (mandatory for PRs)
 - **Purgecss:** CSS purification for production builds
 
 ## Building & Local Development
@@ -123,23 +123,21 @@ When making changes:
 
 ### GitHub Workflows (in `.github/workflows/`)
 
-- **deploy.yml** – Main deployment workflow (runs on push/PR to main/master)
-  - Sets up Ruby 3.3.5, Python 3.13
+- **deploy.yml** – Main deployment workflow (runs on push/PR to main)
+  - Sets up Ruby 3.3, Python 3.13
   - Installs imagemagick, nbconvert
   - Runs `bundle exec jekyll build` with JEKYLL_ENV=production
   - Runs purgecss for CSS optimization
-  - Commits built site to gh-pages branch
+  - Checks the links inside the built site
+  - Commits built site to gh-pages branch (a second job; only for main)
   - **Triggers on:** Changes to site files, assets, config (NOT documentation files alone)
 - **prettier.yml** – Code formatting validation (mandatory)
   - Runs prettier on all files
   - **Fails PRs if code is not properly formatted**
   - Generates HTML diff artifact on failure
-  - Must install prettier locally to avoid failures: `npm install prettier @shopify/prettier-plugin-liquid`
-- **broken-links.yml, broken-links-site.yml** – Link validation
-- **axe.yml** – Accessibility testing
+  - Must install prettier locally to avoid failures: `npm ci`
+- **axe.yml** – Accessibility testing of the published site (started by hand)
 - **codeql.yml** – Security scanning
-- **update-citations.yml** – Automatic citation updates
-- **render-cv.yml** – CV rendering from RenderCV format
 
 ### Pre-commit Requirements
 
@@ -148,7 +146,7 @@ When making changes:
 1. **Prettier formatting (mandatory):**
 
 ```bash
-npm install --save-dev prettier @shopify/prettier-plugin-liquid
+npm ci
 npx prettier . --write
 ```
 

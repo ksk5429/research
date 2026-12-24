@@ -377,7 +377,7 @@ This will add a download button on your CV page that links to the PDF. (The exac
 
 **To disable automatic PDF generation:**
 
-Delete or comment out the [`.github/workflows/render-cv.yml`](.github/workflows/render-cv.yml) workflow file.
+This repository does not contain the `render-cv.yml` workflow, so there is nothing to switch off.
 
 ## Modifying the user and repository information
 

@@ -36,8 +36,8 @@ Before every commit, you **must** run these steps:
 
 1.  **Format Code:**
     ```bash
-    # (First time only)
-    npm install --save-dev prettier @shopify/prettier-plugin-liquid
+    # (First time only) installs the versions that the check on GitHub uses
+    npm ci
     # Format all files
     npx prettier . --write
     ```

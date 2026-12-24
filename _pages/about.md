@@ -44,38 +44,36 @@ Detailed status of every paper and research line, the literature synthesis and t
 ### Journal papers
 
 1. Kim, K.-S., Oh, S.-W., Kim, B.-S., Kim, S.-R. (2025). Investigating scour impacts on natural frequency changes and
-   sensitivity in offshore wind turbine with tripod suction bucket foundations in sand. *Ocean Engineering* 342,
-   123084. [doi:10.1016/j.oceaneng.2025.123084](https://doi.org/10.1016/j.oceaneng.2025.123084)
+   sensitivity in offshore wind turbine with tripod suction bucket foundations in sand. _Ocean Engineering_ 342, 123084. [doi:10.1016/j.oceaneng.2025.123084](https://doi.org/10.1016/j.oceaneng.2025.123084)
 2. Kim, K.-S., Oh, S.-W., Hong, S., Kim, S.-R. (2026). Scour-induced natural frequency degradation of offshore wind
-   turbines with tripod bucket foundations using a 3D FE-calibrated Winkler model. *Ocean Engineering* 362, 126270.
+   turbines with tripod bucket foundations using a 3D FE-calibrated Winkler model. _Ocean Engineering_ 362, 126270.
    [doi:10.1016/j.oceaneng.2026.126270](https://doi.org/10.1016/j.oceaneng.2026.126270)
 3. Kim, K.-S., Oh, S.-W., Hong, S., Kim, B.-S., Yu, H.-S., Kim, S.-R. (2026). Centrifuge assessment of saturation and
    backfill effects on scour-induced response of offshore wind turbine with tripod suction bucket foundations.
-   *Ocean Engineering* 362, 126440. [doi:10.1016/j.oceaneng.2026.126440](https://doi.org/10.1016/j.oceaneng.2026.126440)
+   _Ocean Engineering_ 362, 126440. [doi:10.1016/j.oceaneng.2026.126440](https://doi.org/10.1016/j.oceaneng.2026.126440)
 4. Gu, K.-Y., Tran, N. X., Han, J. M., Kim, K.-S., Ham, K.-W., Kim, S.-R. (2024). Centrifuge study on the uplift
-   behavior of spread foundation for transmission tower in sand. *Canadian Geotechnical Journal* 61(7), 1418–1432.
+   behavior of spread foundation for transmission tower in sand. _Canadian Geotechnical Journal_ 61(7), 1418–1432.
    [doi:10.1139/cgj-2023-0065](https://doi.org/10.1139/cgj-2023-0065)
 5. Han, J. M., Gu, K.-Y., Kim, K.-S., Ham, K.-W., Kim, S.-R. (2024). Calibration of the resistance factors for the
-   LRFD of shallow foundations of transmission towers under uplift loading. *International Journal of Geomechanics*
+   LRFD of shallow foundations of transmission towers under uplift loading. _International Journal of Geomechanics_
    24(8), 04024168. [doi:10.1061/IJGNAI.GMENG-9481](https://doi.org/10.1061/IJGNAI.GMENG-9481)
 6. Gu, K.-Y., Tran, N. X., Han, J. M., Kim, K.-S., Ham, K.-W., Kim, S.-R. (2023). Semianalytical solution for the
-   uplift bearing capacity of spread foundations in sand. *International Journal of Geomechanics* 23(11), 04023193.
+   uplift bearing capacity of spread foundations in sand. _International Journal of Geomechanics_ 23(11), 04023193.
    [doi:10.1061/IJGNAI.GMENG-8167](https://doi.org/10.1061/IJGNAI.GMENG-8167)
 7. Han, J. M., Gu, K.-Y., Kim, K.-S., Ham, K.-W., Kim, S.-R. (2023). Reliability-based serviceability limit state
-   design of spread foundations under uplift loading in cohesionless soils. *Georisk* 17(4), 635–650.
+   design of spread foundations under uplift loading in cohesionless soils. _Georisk_ 17(4), 635–650.
    [doi:10.1080/17499518.2023.2164900](https://doi.org/10.1080/17499518.2023.2164900)
 8. Han, J. M., Gu, K.-Y., Kim, K.-S., Jo, S.-A., Kim, S.-R. (2022). Database classification for LRFD of spread
-   foundations under uplift loading in cohesionless soils. *Probabilistic Engineering Mechanics* 69, 103266.
+   foundations under uplift loading in cohesionless soils. _Probabilistic Engineering Mechanics_ 69, 103266.
    [doi:10.1016/j.probengmech.2022.103266](https://doi.org/10.1016/j.probengmech.2022.103266)
 
 ### Under review
 
 - Kim, K.-S., Lee, G.-S., Ryu, M.-S., Ryu, S., Kim, S.-R. Operational and environmental normalisation of natural
-  frequencies for offshore wind turbine foundation stiffness assessment. *Ocean Engineering*, manuscript
+  frequencies for offshore wind turbine foundation stiffness assessment. _Ocean Engineering_, manuscript
   OE-D-26-15099, under review since 17 November 2026.
 - Kim, K.-S., Han, J. M., Ryu, S., Kim, S.-R. Progressive uplift failure of inverted-T foundations in level and sloping
-  ground observed by PIV. *Canadian Geotechnical Journal*, manuscript cgj-2026-1285, under review since 17 November
-  2026.
+  ground observed by PIV. _Canadian Geotechnical Journal_, manuscript cgj-2026-1285, under review since 17 November 2026.
 
 ### In preparation
 
@@ -87,14 +85,14 @@ Detailed status of every paper and research line, the literature synthesis and t
 ### Conference papers
 
 - Kim, K.-S., Oh, S.-W., Kim, J.-W., Kim, S.-R. (2025). Effect of loading conditions on the natural frequency of
-  offshore wind turbines using centrifuge model test. *5th International Symposium on Frontiers in Offshore
-  Geotechnics (ISFOG 2025)*, Nantes, paper 115.
+  offshore wind turbines using centrifuge model test. _5th International Symposium on Frontiers in Offshore
+  Geotechnics (ISFOG 2025)_, Nantes, paper 115.
 - Kim, K.-S., Hwang, B.-Y., Lee, M.-H., Kim, S.-R. Effect of scour depth on natural frequency of offshore wind turbine
-  with tripod suction bucket foundation. *GEOTEC Hanoi 2023*, 2745–2758.
+  with tripod suction bucket foundation. _GEOTEC Hanoi 2023_, 2745–2758.
   [doi:10.1007/978-981-99-9722-0_190](https://doi.org/10.1007/978-981-99-9722-0_190)
 - Kim, K. S., Gu, K. Y., Han, J. M., Tran, N. X., Kim, S. R., Cho, S. A. (2022). Centrifuge tests on the uplift behavior
-  of spread foundations in cohesionless soils. *10th International Conference on Physical Modelling in Geotechnics
-  (ICPMG 2022)*, Daejeon, paper P00100.
+  of spread foundations in cohesionless soils. _10th International Conference on Physical Modelling in Geotechnics
+  (ICPMG 2022)_, Daejeon, paper P00100.
 
 ## Education
 
